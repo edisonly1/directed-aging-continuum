@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Directed-aging continuum model: code and data"
+authors:
+  - family-names: "Yang"
+    given-names: "Edison"
+    affiliation: "Lambert High School"
+    email: "edisonly2200@gmail.com"
+  - family-names: "Marripalapu"
+    given-names: "Neel"
+    affiliation: "University of Texas at Dallas"
+    email: "npm220001@utdallas.edu"
+license: MIT
+preferred-citation:
+  type: article
+  title: "A continuum internal-variable model for the bond-stiffness channel of directed aging"
+  authors:
+    - family-names: "Yang"
+      given-names: "Edison"
+    - family-names: "Marripalapu"
+      given-names: "Neel"
+  year: 2026
+  # journal: ""    # add on acceptance
+  # doi: ""        # add on acceptance
